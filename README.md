@@ -56,7 +56,7 @@ For commercial licensing and permissions, please contact TravelExpert360.
 
 ---
 
-**Developed by Seyed Benyamin Afzali**
+**Developed by Benyamin Afzali**
 
 Founder & CEO — TravelExpert360
 
@@ -123,7 +123,7 @@ TE360 Player یک نرم‌افزار پخش رسانه برای سیستم‌ع
 
 ---
 
-**طراحی و توسعه توسط سید بنیامین افضلی**
+**طراحی و توسعه توسط بنیامین افضلی**
 
 بنیان‌گذار و مدیرعامل TravelExpert360
 
