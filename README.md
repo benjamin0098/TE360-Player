@@ -1,4 +1,3 @@
-<img width="2558" height="1599" alt="image" src="https://github.com/user-attachments/assets/43f74689-ed3f-42fc-b985-f9d3ab5e6b32" /># TE360 Player
 
 **A Modern Windows Media Player for Videos, Audio & Immersive 360° Experiences**
 
