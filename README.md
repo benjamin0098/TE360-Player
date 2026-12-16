@@ -39,10 +39,10 @@ Designed to deliver a versatile media experience, TE360 Player combines traditio
 ## Screenshots
 
 ### Main Interface
-![TE360 Player Main Interface][(Screenshot 2026-12-17 021700.png)](https://github.com/benjamin0098/TE360-Player/blob/main/screenshots/Screenshot%202026-12-17%20021700.png)
+![TE360 Player Main Interface](screenshots/main-interface.webp)
 
 ### Audio Playback & Visualizer
-![TE360 Player Audio Visualizer](Screenshot 2026-12-17 021736.png)
+![TE360 Player Audio Visualizer](screenshots/audio-visualizer.webp)
 
 ## License & Copyright
 
