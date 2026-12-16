@@ -39,10 +39,10 @@ Designed to deliver a versatile media experience, TE360 Player combines traditio
 ## Screenshots
 
 ### Main Interface
-![TE360 Player Main Interface](screenshots/main-interface.webp)
+![TE360 Player Main Interface](screenshot/main-interface.webp)
 
 ### Audio Playback & Visualizer
-![TE360 Player Audio Visualizer](screenshots/audio-visualizer.webp)
+![TE360 Player Audio Visualizer](screenshot/audio-visualizer.webp)
 
 ## License & Copyright
 
