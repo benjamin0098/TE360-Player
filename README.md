@@ -38,7 +38,11 @@ Designed to deliver a versatile media experience, TE360 Player combines traditio
 
 ## Screenshots
 
-Screenshots and product demonstrations will be added here.
+### Main Interface
+![TE360 Player Main Interface](Screenshot 2026-12-17 021700.png)
+
+### Audio Playback & Visualizer
+![TE360 Player Audio Visualizer](Screenshot 2026-12-17 021736.png)
 
 ## License & Copyright
 
