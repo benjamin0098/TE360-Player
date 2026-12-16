@@ -31,7 +31,7 @@ Designed to deliver a versatile media experience, TE360 Player combines traditio
 |---|---|
 | Product | TE360 Player |
 | Platform | Windows |
-| Developer | Seyed Benyamin Afzali |
+| Developer | Benyamin Afzali |
 | Company | TravelExpert360 |
 | Website | https://travelexpert360.com |
 | Project Type | Desktop Media Player |
@@ -98,18 +98,22 @@ TE360 Player یک نرم‌افزار پخش رسانه برای سیستم‌ع
 |---|---|
 | نام محصول | TE360 Player |
 | سیستم‌عامل | ویندوز |
-| طراح و توسعه‌دهنده | سید بنیامین افضلی |
+| طراح و توسعه‌دهنده | بنیامین افضلی |
 | شرکت | TravelExpert360 |
 | وب‌سایت | https://travelexpert360.com |
 | نوع محصول | پخش‌کننده رسانه دسکتاپ |
 
 ## تصاویر نرم‌افزار
 
-تصاویر محیط برنامه و ویدئوهای معرفی محصول در این بخش قرار خواهند گرفت.
 
+### Main Interface
+![TE360 Player Main Interface](screenshot/main-interface.webp)
+
+### Audio Playback & Visualizer
+![TE360 Player Audio Visualizer](screenshot/audio-visualizer.webp)
 ## مالکیت معنوی و حقوق استفاده
 
-کلیه حقوق مادی و معنوی TE360 Player متعلق به **سید بنیامین افضلی** است.
+کلیه حقوق مادی و معنوی TE360 Player متعلق به **بنیامین افضلی** است.
 
 این مخزن GitHub صرفاً با هدف معرفی محصول و ارائه مستندات آن ایجاد شده است.
 
